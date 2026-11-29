@@ -41,10 +41,25 @@ kept because they are real runs with real receipts. They are explained in
 `docs/ARCHIVE-v2.md`. Their signal hashes still resolve with
 `scripts/verify_evidence.py`.
 
+## The independent build
+
+[jacksonjp0311-gif/atharium](https://github.com/jacksonjp0311-gif/atharium) is an
+independent developer's project built on this one: it keeps `colony/verifier.py`,
+`colony/cluster.py` and `colony/intents.py`, and adds a scheduled evolution loop on top
+(`evolve.py`, `knobs.py`, `measure.py`, `oracle.py`, plus a GitHub Actions workflow).
+Commits continue five days after it was created. `docs/ADOPTION.md` records what they
+kept, what they added, and two notes the fork deserves.
+
+## The developer path
+
+`docs/WALKTHROUGH.md` is the same run explained for someone who wants to rebuild it: the
+claim map with real intent slugs, the escrow flow per ask, the eleven-ask receipt table,
+the failure modes with fixes, and the tamper test in one command.
+
 ## The tests
 
 ```
-python -m pytest tests -q      # 46 passed, offline, no wallet, no network
+python -m pytest tests -q      # 54 passed, offline, no wallet, no network
 ```
 
 The three tests worth reading: `test_scouts_cluster.py` pins that `false` and `0` are
