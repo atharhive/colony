@@ -34,6 +34,7 @@ could not be verified) plus a JSON bundle with a sha256 that a third party can r
 receipt or a budget total was edited after the run.
 
 Links: [repository](https://github.com/atharhive/colony) -
+[walkthrough](https://github.com/atharhive/colony/blob/main/docs/WALKTHROUGH.md) -
 [usage](https://github.com/atharhive/colony/blob/main/docs/USAGE.md) -
 [pricing](https://github.com/atharhive/colony/blob/main/docs/PRICING.md) -
 [decisions](https://github.com/atharhive/colony/blob/main/docs/DECISIONS.md)
@@ -80,6 +81,40 @@ sanctions intent.
 Free paths that spend nothing: `colony claims`, `colony ledger`,
 `scripts/verify_bundle.py evidence/colony-maersk-20261121.json`, and `pytest tests -q`.
 Maintained by @atharhive.
+
+### Independent adoption - already happened
+
+[`jacksonjp0311-gif/atharium`](https://github.com/jacksonjp0311-gif/atharium), created 24
+November 2026, is an independent developer's project built on Colony. It is not a GitHub
+fork: they copied the geometry into their own tree and put a loop on top of it.
+
+- Kept from Colony, in their own files: `colony/cluster.py`, `colony/intents.py`,
+  `colony/verifier.py` - the cluster map, the claim registry and the independent verifier.
+- Added: `evolve.py`, `knobs.py`, `measure.py`, `oracle.py` and a scheduled GitHub Actions
+  workflow that mutates one knob, re-measures against a fixed seed set, and keeps the
+  change only when it wins against a frozen twin control and an oracle gate.
+- Still running: commits through 29 November 2026, five days after it was created.
+
+The verifier was copied and left outside the mutation set, which is the correct reading of
+the boundary: the part that cannot change is pinned, the part that is new to them moves.
+`docs/ADOPTION.md` records what they kept, what they added, and two notes the fork
+deserves (held-out seeds for the accept-time score, and test coverage for the four new
+modules).
+
+This is the adoption evidence that matters here: not a star, not a repost, and not a
+teammate. An independent developer read the design, reused three modules, and runs
+something Colony itself does not do.
+
+### Growth and education
+
+- Three dated public posts (the problem and the number / the cost argument / what could
+  not be verified), each with the measured figures and the repository link:
+  [`docs/GROWTH.md`](docs/GROWTH.md).
+- A developer walkthrough that explains the Telegraph escrow flow ask by ask, with the real
+  receipt table, the failure modes, the measured costs, and a one-command tamper test:
+  [`docs/WALKTHROUGH.md`](docs/WALKTHROUGH.md).
+- Honest limitations kept in the repository rather than in a pitch: testnet prices, three
+  failed sanctions asks, and the technical critique of the independent build.
 
 ### Demo video
 
@@ -135,9 +170,10 @@ reinforce each other.
 
 ## Before submitting - checklist
 
-- [ ] Star [telegraphprotocol/bounties](https://github.com/telegraphprotocol/bounties)
+- [x] Star [telegraphprotocol/bounties](https://github.com/telegraphprotocol/bounties) (verified 29 Nov 2026)
 - [ ] Pick the track on the form for each entry (the form is per entry)
 - [ ] Paste the summary and the five answers
-- [ ] Attach the evidence links (`evidence/`, `docs/USAGE.md`, verify output)
+- [ ] Attach the evidence links (`evidence/`, `docs/WALKTHROUGH.md`, `docs/USAGE.md`, verify output)
+- [ ] Cite the independent build: [jacksonjp0311-gif/atharium](https://github.com/jacksonjp0311-gif/atharium) and `docs/ADOPTION.md`
 - [ ] Set showcase permission and buyer-introduction preference
 - [ ] Submit by 1 December 2026, 23:59 UTC

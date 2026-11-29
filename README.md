@@ -184,13 +184,14 @@ truth/               evaluation material contributed to the pool
 - [Pricing](docs/PRICING.md) - measured cost per decision
 - [Decisions](docs/DECISIONS.md) - why v2 was thrown away
 - [Usage](docs/USAGE.md) - one decision end to end
+- [Walkthrough](docs/WALKTHROUGH.md) - the Telegraph escrow flow, ask by ask, with the real receipts
 - [Troubleshooting](docs/TROUBLESHOOTING.md) - every failure these runs hit
 - [Evidence index](docs/EVIDENCE.md) - five minutes for a reviewer
 - [Adoption](docs/ADOPTION.md) - independent work built on Colony
 
 ## Status
 
-Testnet only. 93 commits, 54 tests, 11 paid asks in the committed run, one mission
+Testnet only. 100 commits, 54 tests, 11 paid asks in the committed run, one mission
 (Mission 03, Institutional Markets) with macro and FX bought as supporting claims. No
 miner shipped yet.
 
