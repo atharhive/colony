@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from eth_account import Account  # noqa: E402
 from eth_utils import keccak  # noqa: E402
 
-from core.wallet import load_wallet  # noqa: E402
+from colony.wallet import load_wallet  # noqa: E402
 
 RPC = "https://ethereum-sepolia-rpc.publicnode.com"
 NODE = "https://devnode.telegraphprotocol.com"
