@@ -1,0 +1,765 @@
+{
+ "company": "A.P. Moller-Maersk A/S",
+ "question": "Is this counterparty safe for 60-day payment terms?",
+ "verdict": {
+  "verdict": "ALLOW WITH CONDITIONS",
+  "confidence": 50,
+  "reasons": [
+   "no sanctions match reported by the sources that answered",
+   "registry reports the entity as active",
+   "filings: every scout returned an empty answer",
+   "macro: every scout returned an empty answer"
+  ]
+ },
+ "clusters": {
+  "sanctions": {
+   "claim_id": "sanctions",
+   "state": "settled",
+   "scouts": 3,
+   "solid": 3,
+   "empty": 0,
+   "failed": 0,
+   "cost_usd": 0.03,
+   "agreement": {
+    "matched": 1.0,
+    "match_score": 1.0
+   },
+   "facts": [
+    {
+     "claim_id": "sanctions",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "params": {
+      "name": "A.P. Moller-Maersk A/S"
+     },
+     "miner": "OFAC SDN Entity Screen",
+     "miner_id": "5433",
+     "fields": {
+      "matched": false,
+      "match_score": null
+     },
+     "price_usd": 0.01,
+     "receipt": {
+      "receipt_hash": "0x32cfe91b19096a5d38d80e1328dfd443653ec940278340909126b7bd0c6f5b85",
+      "rail": "escrow",
+      "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+      "miner": "5433",
+      "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+      "amount_uusdc": "10000",
+      "epoch_id": 118,
+      "settlement": "epoch",
+      "chain": "telegraph",
+      "timestamp": 1796422547
+     },
+     "signal_hash": "0x2a677450d57feedac17737d923c936b59111fd7a22a92ffbf4bbdfdcc5420402",
+     "ok": true,
+     "empty": false,
+     "error": null
+    },
+    {
+     "claim_id": "sanctions",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "params": {
+      "name": "A.P. Moller-Maersk A/S"
+     },
+     "miner": "UN Consolidated Sanctions Screen",
+     "miner_id": "2860",
+     "fields": {
+      "matched": false,
+      "match_score": null
+     },
+     "price_usd": 0.01,
+     "receipt": {
+      "receipt_hash": "0x29c8c5a2b664ba08711cd42302bbd703e93639cbdb36cce7d71ecf1f4ebae071",
+      "rail": "escrow",
+      "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+      "miner": "2860",
+      "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+      "amount_uusdc": "10000",
+      "epoch_id": 118,
+      "settlement": "epoch",
+      "chain": "telegraph",
+      "timestamp": 1796422590
+     },
+     "signal_hash": "0xd26b5d3220a888b3616e6d9bbb033851f7021e26e28ec397d664ed585bd977cb",
+     "ok": true,
+     "empty": false,
+     "error": null
+    },
+    {
+     "claim_id": "sanctions",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "params": {
+      "name": "A.P. Moller-Maersk A/S"
+     },
+     "miner": "Cachet Sanctions",
+     "miner_id": "6209",
+     "fields": {
+      "matched": false,
+      "match_score": 0
+     },
+     "price_usd": 0.01,
+     "receipt": {
+      "receipt_hash": "0x7fbe6db868126f8ec280205fe766adb32673a8620e13923533a07dab6a4c4004",
+      "rail": "escrow",
+      "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+      "miner": "6209",
+      "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+      "amount_uusdc": "10000",
+      "epoch_id": 118,
+      "settlement": "epoch",
+      "chain": "telegraph",
+      "timestamp": 1796422596
+     },
+     "signal_hash": "0xf0726270ed21776630ca1dec18a690685fb5896240f7d75747224673e62774af",
+     "ok": true,
+     "empty": false,
+     "error": null
+    }
+   ]
+  },
+  "registry": {
+   "claim_id": "registry",
+   "state": "single",
+   "scouts": 5,
+   "solid": 1,
+   "empty": 0,
+   "failed": 4,
+   "cost_usd": 0.01,
+   "agreement": {
+    "legal_name": 1.0,
+    "registration_id": 1.0,
+    "active": 1.0
+   },
+   "facts": [
+    {
+     "claim_id": "registry",
+     "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+     "params": {
+      "company": "A.P. Moller-Maersk A/S",
+      "jurisdiction": "Denmark"
+     },
+     "miner": "corp-fedreg",
+     "miner_id": "5568",
+     "fields": {},
+     "price_usd": 0.0,
+     "receipt": null,
+     "signal_hash": null,
+     "ok": false,
+     "empty": false,
+     "error": "HTTP 503 from /engine/v1/ask/5568: {\"error\":\"no_compatible_miner\",\"intent\":\"CORPORATE_REGISTRY_LOOKUP_GENERAL\",\"message\":\"no request built for a miner serving CORPORATE_REGISTRY_LOOKUP_GENERAL carries the resolved input\"}"
+    },
+    {
+     "claim_id": "registry",
+     "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+     "params": {
+      "company": "A.P. Moller-Maersk A/S",
+      "jurisdiction": "Denmark"
+     },
+     "miner": "corp-gleif",
+     "miner_id": "3156",
+     "fields": {},
+     "price_usd": 0.0,
+     "receipt": null,
+     "signal_hash": null,
+     "ok": false,
+     "empty": false,
+     "error": "HTTP 503 from /engine/v1/ask/3156: {\"error\":\"no_compatible_miner\",\"intent\":\"CORPORATE_REGISTRY_LOOKUP_GENERAL\",\"message\":\"no request built for a miner serving CORPORATE_REGISTRY_LOOKUP_GENERAL carries the resolved input\"}"
+    },
+    {
+     "claim_id": "registry",
+     "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+     "params": {
+      "company": "A.P. Moller-Maersk A/S",
+      "jurisdiction": "Denmark"
+     },
+     "miner": "corp-gleif-apple",
+     "miner_id": "3157",
+     "fields": {},
+     "price_usd": 0.0,
+     "receipt": null,
+     "signal_hash": null,
+     "ok": false,
+     "empty": false,
+     "error": "HTTP 503 from /engine/v1/ask/3157: {\"error\":\"no_compatible_miner\",\"intent\":\"CORPORATE_REGISTRY_LOOKUP_GENERAL\",\"message\":\"no request built for a miner serving CORPORATE_REGISTRY_LOOKUP_GENERAL carries the resolved input\"}"
+    },
+    {
+     "claim_id": "registry",
+     "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+     "params": {
+      "company": "A.P. Moller-Maersk A/S",
+      "jurisdiction": "Denmark"
+     },
+     "miner": "ZK Corporate Atlas \u2014 Live Registry Identity and Status",
+     "miner_id": "5191",
+     "fields": {
+      "legal_name": "A.P. M\u00d8LLER - M\u00c6RSK A/S",
+      "registration_id": "22756214",
+      "active": true
+     },
+     "price_usd": 0.01,
+     "receipt": {
+      "receipt_hash": "0xb776df6f95ff98e0c0f7e903bd32734f7529a32826f984bf3bb7fe9c5048306f",
+      "rail": "escrow",
+      "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+      "miner": "5191",
+      "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+      "amount_uusdc": "10000",
+      "epoch_id": 118,
+      "settlement": "epoch",
+      "chain": "telegraph",
+      "timestamp": 1796422602
+     },
+     "signal_hash": "0xe6446c0a06e6324d065d83184303635065d120004414e890dc8b2dd6e5d1a191",
+     "ok": true,
+     "empty": false,
+     "error": null
+    },
+    {
+     "claim_id": "registry",
+     "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+     "params": {
+      "company": "A.P. Moller-Maersk A/S",
+      "jurisdiction": "Denmark"
+     },
+     "miner": "miner-3158",
+     "miner_id": "3158",
+     "fields": {},
+     "price_usd": 0.0,
+     "receipt": null,
+     "signal_hash": null,
+     "ok": false,
+     "empty": false,
+     "error": "HTTP 503 from /engine/v1/ask/3158: {\"error\":\"no_compatible_miner\",\"intent\":\"CORPORATE_REGISTRY_LOOKUP_GENERAL\",\"message\":\"no request built for a miner serving CORPORATE_REGISTRY_LOOKUP_GENERAL carries the resolved input\"}"
+    }
+   ]
+  },
+  "filings": {
+   "claim_id": "filings",
+   "state": "blind",
+   "scouts": 1,
+   "solid": 0,
+   "empty": 1,
+   "failed": 0,
+   "cost_usd": 0.01,
+   "agreement": {},
+   "facts": [
+    {
+     "claim_id": "filings",
+     "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+     "params": {
+      "entity": "A.P. Moller-Maersk A/S",
+      "period": "last 12 months"
+     },
+     "miner": "Federal Register Public Inspection",
+     "miner_id": "3740",
+     "fields": {
+      "filing_count": null
+     },
+     "price_usd": 0.01,
+     "receipt": {
+      "receipt_hash": "0xb31d2885fa66d2b2c24f069362f236dafe2853d58d11b9a0b68397ef4386b896",
+      "rail": "escrow",
+      "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+      "miner": "3740",
+      "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+      "amount_uusdc": "10000",
+      "epoch_id": 118,
+      "settlement": "epoch",
+      "chain": "telegraph",
+      "timestamp": 1796422556
+     },
+     "signal_hash": "0xb4e41859d56e8f3b88245d5878f360319400273bdbe8daf96cf3ce16849a1856",
+     "ok": true,
+     "empty": true,
+     "error": null
+    }
+   ]
+  },
+  "identity": {
+   "claim_id": "identity",
+   "state": "single",
+   "scouts": 1,
+   "solid": 1,
+   "empty": 0,
+   "failed": 0,
+   "cost_usd": 0.01,
+   "agreement": {
+    "company": 1.0,
+    "employee_count": null,
+    "industry": 1.0,
+    "headquarters": null
+   },
+   "facts": [
+    {
+     "claim_id": "identity",
+     "intent": "B2B_IDENTITY_ENRICHMENT_GENERAL",
+     "params": {
+      "company": "maersk.com"
+     },
+     "miner": "Brandfetch Search",
+     "miner_id": "3022",
+     "fields": {
+      "company": "maersk.com",
+      "employee_count": null,
+      "industry": "Maersk",
+      "headquarters": null
+     },
+     "price_usd": 0.01,
+     "receipt": {
+      "receipt_hash": "0x824d0d41ce3f2babf2464bf218515c1218efc02ba07f381f9d12905f6a65f407",
+      "rail": "escrow",
+      "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+      "miner": "3022",
+      "intent": "B2B_IDENTITY_ENRICHMENT_GENERAL",
+      "amount_uusdc": "10000",
+      "epoch_id": 118,
+      "settlement": "epoch",
+      "chain": "telegraph",
+      "timestamp": 1796422561
+     },
+     "signal_hash": "0x934042ef6afea4d9bdd42731037e10c8ac1ec66d29b99021b77b08b7ec856994",
+     "ok": true,
+     "empty": false,
+     "error": null
+    }
+   ]
+  },
+  "news": {
+   "claim_id": "news",
+   "state": "single",
+   "scouts": 2,
+   "solid": 1,
+   "empty": 0,
+   "failed": 1,
+   "cost_usd": 0.01,
+   "agreement": {
+    "result_count": 1.0,
+    "sources": null
+   },
+   "facts": [
+    {
+     "claim_id": "news",
+     "intent": "NEWS_SEARCH_GENERAL",
+     "params": {
+      "query": "$company sanctions investigation"
+     },
+     "miner": "newswire-search",
+     "miner_id": "5399",
+     "fields": {},
+     "price_usd": 0.0,
+     "receipt": null,
+     "signal_hash": null,
+     "ok": false,
+     "empty": false,
+     "error": "HTTP 503 from /engine/v1/ask/5399: {\"error\":\"could not route this question now, try again later\"}"
+    },
+    {
+     "claim_id": "news",
+     "intent": "NEWS_SEARCH_GENERAL",
+     "params": {
+      "query": "$company sanctions investigation"
+     },
+     "miner": "NewsWire Verified News Search",
+     "miner_id": "4963",
+     "fields": {
+      "result_count": 0,
+      "sources": null
+     },
+     "price_usd": 0.01,
+     "receipt": {
+      "receipt_hash": "0x5df8f15c8b026b51836b99e4d2cb53b0596cafec13a72c6dc6300860cc018e0a",
+      "rail": "escrow",
+      "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+      "miner": "4963",
+      "intent": "NEWS_SEARCH_GENERAL",
+      "amount_uusdc": "10000",
+      "epoch_id": 118,
+      "settlement": "epoch",
+      "chain": "telegraph",
+      "timestamp": 1796422579
+     },
+     "signal_hash": "0x5c5cf7d7777be163130f640e524e038d19e62712491b0bd57b1798c8f32c0f83",
+     "ok": true,
+     "empty": false,
+     "error": null
+    }
+   ]
+  },
+  "macro": {
+   "claim_id": "macro",
+   "state": "blind",
+   "scouts": 1,
+   "solid": 0,
+   "empty": 1,
+   "failed": 0,
+   "cost_usd": 0.01,
+   "agreement": {},
+   "facts": [
+    {
+     "claim_id": "macro",
+     "intent": "MACRO_ECONOMIC_INDICATOR_GENERAL",
+     "params": {
+      "indicator": "unemployment rate",
+      "country": "Denmark",
+      "year": 2025
+     },
+     "miner": "ChainSight \u2014 Universal Intelligence & Data Oracle",
+     "miner_id": "6204",
+     "fields": {
+      "rate_pct": null
+     },
+     "price_usd": 0.01,
+     "receipt": {
+      "receipt_hash": "0x56a0dd96e6b59508d24f04b63455fe2b61514adb7784722e944a39aeb3052e7a",
+      "rail": "escrow",
+      "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+      "miner": "6204",
+      "intent": "MACRO_ECONOMIC_INDICATOR_GENERAL",
+      "amount_uusdc": "10000",
+      "epoch_id": 118,
+      "settlement": "epoch",
+      "chain": "telegraph",
+      "timestamp": 1796422581
+     },
+     "signal_hash": "0xc2ff7382ea6f793654460f402a1174c114f0545d495b1e8baca16ba5cffc9b98",
+     "ok": true,
+     "empty": true,
+     "error": null
+    }
+   ]
+  },
+  "fx": {
+   "claim_id": "fx",
+   "state": "single",
+   "scouts": 1,
+   "solid": 1,
+   "empty": 0,
+   "failed": 0,
+   "cost_usd": 0.01,
+   "agreement": {
+    "converted_amount": 1.0
+   },
+   "facts": [
+    {
+     "claim_id": "fx",
+     "intent": "CURRENCY_EXCHANGE_CONVERT",
+     "params": {
+      "from_currency": "USD",
+      "to_currency": "DKK",
+      "amount": 1000.0
+     },
+     "miner": "Nightshift FX Convert (Frankfurter ECB)",
+     "miner_id": "6237",
+     "fields": {
+      "converted_amount": 6919
+     },
+     "price_usd": 0.01,
+     "receipt": {
+      "receipt_hash": "0xe9e985dd8796f581c838c8f133de31ecd1142a330a86fe70e047ab5ea4f0850e",
+      "rail": "escrow",
+      "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+      "miner": "6237",
+      "intent": "CURRENCY_EXCHANGE_CONVERT",
+      "amount_uusdc": "10000",
+      "epoch_id": 118,
+      "settlement": "epoch",
+      "chain": "telegraph",
+      "timestamp": 1796422587
+     },
+     "signal_hash": "0xae9a9828e167da49c8b4ab6fdf57d99780566f796f46317497bc395417cac4a5",
+     "ok": true,
+     "empty": false,
+     "error": null
+    }
+   ]
+  }
+ },
+ "ledger": {
+  "purchases": 14,
+  "spent_usd": 0.09,
+  "by_intent": {
+   "SANCTIONS_SCREENING_MATCH_GENERAL": 0.03,
+   "CORPORATE_REGISTRY_LOOKUP_GENERAL": 0.01,
+   "REGULATORY_FILING_MONITOR_GENERAL": 0.01,
+   "B2B_IDENTITY_ENRICHMENT_GENERAL": 0.01,
+   "NEWS_SEARCH_GENERAL": 0.01,
+   "MACRO_ECONOMIC_INDICATOR_GENERAL": 0.01,
+   "CURRENCY_EXCHANGE_CONVERT": 0.01
+  },
+  "entries": [
+   {
+    "at": "2026-12-04T22:15:47.792977+00:00",
+    "claim": "sanctions",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "miner": "OFAC SDN Entity Screen",
+    "miner_id": "5433",
+    "price_usd": 0.01,
+    "ok": true,
+    "signal_hash": "0x2a677450d57feedac17737d923c936b59111fd7a22a92ffbf4bbdfdcc5420402",
+    "receipt": {
+     "receipt_hash": "0x32cfe91b19096a5d38d80e1328dfd443653ec940278340909126b7bd0c6f5b85",
+     "rail": "escrow",
+     "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+     "miner": "5433",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "amount_uusdc": "10000",
+     "epoch_id": 118,
+     "settlement": "epoch",
+     "chain": "telegraph",
+     "timestamp": 1796422547
+    }
+   },
+   {
+    "at": "2026-12-04T22:15:55.700517+00:00",
+    "claim": "registry",
+    "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+    "miner": "corp-fedreg",
+    "miner_id": "5568",
+    "price_usd": 0.0,
+    "ok": false,
+    "signal_hash": null,
+    "receipt": null
+   },
+   {
+    "at": "2026-12-04T22:15:55.700703+00:00",
+    "claim": "registry",
+    "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+    "miner": "corp-gleif",
+    "miner_id": "3156",
+    "price_usd": 0.0,
+    "ok": false,
+    "signal_hash": null,
+    "receipt": null
+   },
+   {
+    "at": "2026-12-04T22:15:55.700764+00:00",
+    "claim": "registry",
+    "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+    "miner": "corp-gleif-apple",
+    "miner_id": "3157",
+    "price_usd": 0.0,
+    "ok": false,
+    "signal_hash": null,
+    "receipt": null
+   },
+   {
+    "at": "2026-12-04T22:15:56.091709+00:00",
+    "claim": "filings",
+    "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+    "miner": "Federal Register Public Inspection",
+    "miner_id": "3740",
+    "price_usd": 0.01,
+    "ok": true,
+    "signal_hash": "0xb4e41859d56e8f3b88245d5878f360319400273bdbe8daf96cf3ce16849a1856",
+    "receipt": {
+     "receipt_hash": "0xb31d2885fa66d2b2c24f069362f236dafe2853d58d11b9a0b68397ef4386b896",
+     "rail": "escrow",
+     "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+     "miner": "3740",
+     "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+     "amount_uusdc": "10000",
+     "epoch_id": 118,
+     "settlement": "epoch",
+     "chain": "telegraph",
+     "timestamp": 1796422556
+    }
+   },
+   {
+    "at": "2026-12-04T22:16:01.283743+00:00",
+    "claim": "identity",
+    "intent": "B2B_IDENTITY_ENRICHMENT_GENERAL",
+    "miner": "Brandfetch Search",
+    "miner_id": "3022",
+    "price_usd": 0.01,
+    "ok": true,
+    "signal_hash": "0x934042ef6afea4d9bdd42731037e10c8ac1ec66d29b99021b77b08b7ec856994",
+    "receipt": {
+     "receipt_hash": "0x824d0d41ce3f2babf2464bf218515c1218efc02ba07f381f9d12905f6a65f407",
+     "rail": "escrow",
+     "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+     "miner": "3022",
+     "intent": "B2B_IDENTITY_ENRICHMENT_GENERAL",
+     "amount_uusdc": "10000",
+     "epoch_id": 118,
+     "settlement": "epoch",
+     "chain": "telegraph",
+     "timestamp": 1796422561
+    }
+   },
+   {
+    "at": "2026-12-04T22:16:19.152030+00:00",
+    "claim": "news",
+    "intent": "NEWS_SEARCH_GENERAL",
+    "miner": "newswire-search",
+    "miner_id": "5399",
+    "price_usd": 0.0,
+    "ok": false,
+    "signal_hash": null,
+    "receipt": null
+   },
+   {
+    "at": "2026-12-04T22:16:19.152173+00:00",
+    "claim": "news",
+    "intent": "NEWS_SEARCH_GENERAL",
+    "miner": "NewsWire Verified News Search",
+    "miner_id": "4963",
+    "price_usd": 0.01,
+    "ok": true,
+    "signal_hash": "0x5c5cf7d7777be163130f640e524e038d19e62712491b0bd57b1798c8f32c0f83",
+    "receipt": {
+     "receipt_hash": "0x5df8f15c8b026b51836b99e4d2cb53b0596cafec13a72c6dc6300860cc018e0a",
+     "rail": "escrow",
+     "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+     "miner": "4963",
+     "intent": "NEWS_SEARCH_GENERAL",
+     "amount_uusdc": "10000",
+     "epoch_id": 118,
+     "settlement": "epoch",
+     "chain": "telegraph",
+     "timestamp": 1796422579
+    }
+   },
+   {
+    "at": "2026-12-04T22:16:21.780529+00:00",
+    "claim": "macro",
+    "intent": "MACRO_ECONOMIC_INDICATOR_GENERAL",
+    "miner": "ChainSight \u2014 Universal Intelligence & Data Oracle",
+    "miner_id": "6204",
+    "price_usd": 0.01,
+    "ok": true,
+    "signal_hash": "0xc2ff7382ea6f793654460f402a1174c114f0545d495b1e8baca16ba5cffc9b98",
+    "receipt": {
+     "receipt_hash": "0x56a0dd96e6b59508d24f04b63455fe2b61514adb7784722e944a39aeb3052e7a",
+     "rail": "escrow",
+     "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+     "miner": "6204",
+     "intent": "MACRO_ECONOMIC_INDICATOR_GENERAL",
+     "amount_uusdc": "10000",
+     "epoch_id": 118,
+     "settlement": "epoch",
+     "chain": "telegraph",
+     "timestamp": 1796422581
+    }
+   },
+   {
+    "at": "2026-12-04T22:16:27.706044+00:00",
+    "claim": "fx",
+    "intent": "CURRENCY_EXCHANGE_CONVERT",
+    "miner": "Nightshift FX Convert (Frankfurter ECB)",
+    "miner_id": "6237",
+    "price_usd": 0.01,
+    "ok": true,
+    "signal_hash": "0xae9a9828e167da49c8b4ab6fdf57d99780566f796f46317497bc395417cac4a5",
+    "receipt": {
+     "receipt_hash": "0xe9e985dd8796f581c838c8f133de31ecd1142a330a86fe70e047ab5ea4f0850e",
+     "rail": "escrow",
+     "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+     "miner": "6237",
+     "intent": "CURRENCY_EXCHANGE_CONVERT",
+     "amount_uusdc": "10000",
+     "epoch_id": 118,
+     "settlement": "epoch",
+     "chain": "telegraph",
+     "timestamp": 1796422587
+    }
+   },
+   {
+    "at": "2026-12-04T22:16:36.678403+00:00",
+    "claim": "sanctions",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "miner": "UN Consolidated Sanctions Screen",
+    "miner_id": "2860",
+    "price_usd": 0.01,
+    "ok": true,
+    "signal_hash": "0xd26b5d3220a888b3616e6d9bbb033851f7021e26e28ec397d664ed585bd977cb",
+    "receipt": {
+     "receipt_hash": "0x29c8c5a2b664ba08711cd42302bbd703e93639cbdb36cce7d71ecf1f4ebae071",
+     "rail": "escrow",
+     "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+     "miner": "2860",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "amount_uusdc": "10000",
+     "epoch_id": 118,
+     "settlement": "epoch",
+     "chain": "telegraph",
+     "timestamp": 1796422590
+    }
+   },
+   {
+    "at": "2026-12-04T22:16:36.678513+00:00",
+    "claim": "sanctions",
+    "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+    "miner": "Cachet Sanctions",
+    "miner_id": "6209",
+    "price_usd": 0.01,
+    "ok": true,
+    "signal_hash": "0xf0726270ed21776630ca1dec18a690685fb5896240f7d75747224673e62774af",
+    "receipt": {
+     "receipt_hash": "0x7fbe6db868126f8ec280205fe766adb32673a8620e13923533a07dab6a4c4004",
+     "rail": "escrow",
+     "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+     "miner": "6209",
+     "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+     "amount_uusdc": "10000",
+     "epoch_id": 118,
+     "settlement": "epoch",
+     "chain": "telegraph",
+     "timestamp": 1796422596
+    }
+   },
+   {
+    "at": "2026-12-04T22:16:45.489462+00:00",
+    "claim": "registry",
+    "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+    "miner": "ZK Corporate Atlas \u2014 Live Registry Identity and Status",
+    "miner_id": "5191",
+    "price_usd": 0.01,
+    "ok": true,
+    "signal_hash": "0xe6446c0a06e6324d065d83184303635065d120004414e890dc8b2dd6e5d1a191",
+    "receipt": {
+     "receipt_hash": "0xb776df6f95ff98e0c0f7e903bd32734f7529a32826f984bf3bb7fe9c5048306f",
+     "rail": "escrow",
+     "payer": "0xb2b73753bc5396f5ebb34b0ea099abccfc6f2147",
+     "miner": "5191",
+     "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+     "amount_uusdc": "10000",
+     "epoch_id": 118,
+     "settlement": "epoch",
+     "chain": "telegraph",
+     "timestamp": 1796422602
+    }
+   },
+   {
+    "at": "2026-12-04T22:16:45.489653+00:00",
+    "claim": "registry",
+    "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+    "miner": "miner-3158",
+    "miner_id": "3158",
+    "price_usd": 0.0,
+    "ok": false,
+    "signal_hash": null,
+    "receipt": null
+   }
+  ]
+ },
+ "budget": {
+  "total_usd": 0.15,
+  "spent_usd": 0.09,
+  "remaining_usd": 0.06,
+  "purchases": 9
+ },
+ "escalations": [
+  {
+   "claim": "sanctions",
+   "miners": 2,
+   "reason": "escalation:single"
+  },
+  {
+   "claim": "registry",
+   "miners": 2,
+   "reason": "escalation:dead"
+  }
+ ],
+ "bundle_sha256": "9c2e105f4d38442f85d859e249fe782737a41c7f27dcd95a169bd7b5bb6295a1",
+ "memo": "# A.P. Moller-Maersk A/S\n\n**Verdict: ALLOW WITH CONDITIONS**  \u00b7  confidence 50/100  \u00b7  spent $0.0900 on 9 purchases\n\n- no sanctions match reported by the sources that answered\n- registry reports the entity as active\n- filings: every scout returned an empty answer\n- macro: every scout returned an empty answer\n\n## What the swarm bought\n\n- **sanctions** (settled) \u2014 matched: False [1],[11],[12]\n- **registry** (single) \u2014 legal_name: A.P. M\u00d8LLER - M\u00c6RSK A/S; registration_id: 22756214; active: True [2],[3],[4],[13],[14]\n- **filings** (blind) \u2014 nothing usable came back [5]\n- **identity** (single) \u2014 company: maersk.com; industry: Maersk [6]\n- **news** (single) \u2014 result_count: 0 [7],[8]\n- **macro** (blind) \u2014 nothing usable came back [9]\n- **fx** (single) \u2014 converted_amount: 6919 [10]\n\n## What we could not verify\n- filings: no usable answer was returned, so nothing is asserted about it.\n- macro: no usable answer was returned, so nothing is asserted about it.\n\n## Receipts\n\n| # | claim | miner | price | signal |\n|---|-------|-------|-------|--------|\n| 1 | sanctions | OFAC SDN Entity Screen | $0.0100 | `0x2a677450d5` |\n| 2 | registry | corp-fedreg | $0.0000 | `\u2014` |\n| 3 | registry | corp-gleif | $0.0000 | `\u2014` |\n| 4 | registry | corp-gleif-apple | $0.0000 | `\u2014` |\n| 5 | filings | Federal Register Public Inspection | $0.0100 | `0xb4e41859d5` |\n| 6 | identity | Brandfetch Search | $0.0100 | `0x934042ef6a` |\n| 7 | news | newswire-search | $0.0000 | `\u2014` |\n| 8 | news | NewsWire Verified News Search | $0.0100 | `0x5c5cf7d777` |\n| 9 | macro | ChainSight \u2014 Universal Intelligence & Data Oracle | $0.0100 | `0xc2ff7382ea` |\n| 10 | fx | Nightshift FX Convert (Frankfurter ECB) | $0.0100 | `0xae9a9828e1` |\n| 11 | sanctions | UN Consolidated Sanctions Screen | $0.0100 | `0xd26b5d3220` |\n| 12 | sanctions | Cachet Sanctions | $0.0100 | `0xf0726270ed` |\n| 13 | registry | ZK Corporate Atlas \u2014 Live Registry Identity and Status | $0.0100 | `0xe6446c0a06` |\n| 14 | registry | miner-3158 | $0.0000 | `\u2014` |\n\n## Cost\n\n- asks made: 14 (answered: 9)\n- purchases billed: 9\n- spent: $0.0900 of $0.15 budget\n- escalated: sanctions, registry\n"
+}
